@@ -1,2 +1,7 @@
-Hello this is Keerthanaa N.
+<<<<<<< HEAD
+Hello this is Keerthanaa N
 This is my first edit.
+=======
+Hello this is Keerthanaa N
+This is my first edit.
+>>>>>>> Edit
